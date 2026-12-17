@@ -15,4 +15,14 @@ public class Code06 {
         }
         return res;
     }
+
+    public int numIdenticalPairs2(int[] nums) {
+        int[] help = new int[101];
+        int res = 0;
+        for (int i = 0; i < nums.length; i++) {
+            res += help[nums[i]];
+            help[nums[i]]++;
+        }
+        return res;
+    }
 }
